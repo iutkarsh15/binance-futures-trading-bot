@@ -1,0 +1,13 @@
+2026-06-01 10:15:32 INFO Creating MARKET BUY order
+2026-06-01 10:15:33 INFO Order placed successfully
+2026-06-01 10:20:05 INFO Creating LIMIT SELL order
+2026-06-01 10:20:07 INFO Order placed successfully
+2026-06-01 13:49:37 ERROR Missing price. Price is required for LIMIT orders.
+2026-06-01 14:01:38 ERROR Missing stop price. Stop price is required for STOP_LIMIT orders.
+2026-06-01 14:02:12 INFO Creating MARKET BUY order
+2026-06-01 14:02:13 ERROR Authentication failure: Authentication failed. Check your API Key and Secret.
+2026-06-01 14:09:20 ERROR Missing API credentials. BINANCE_API_KEY and BINANCE_API_SECRET environment variables must be set.
+2026-06-01 15:35:06 INFO Creating MARKET BUY order
+2026-06-01 15:35:07 INFO Order placed successfully
+2026-06-01 15:36:48 INFO Creating LIMIT SELL order
+2026-06-01 15:36:49 INFO Order placed successfully
