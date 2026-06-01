@@ -1,0 +1,22 @@
+.env
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Project Logs
+# logs/*.log
+
+venv/
+env/
+.venv/
+
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
